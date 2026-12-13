@@ -10,6 +10,7 @@ Hoy desarrollo el sistema de gestión contractual de la ESE Hospital Manuel Elki
 | --- | --- | --- |
 | [Universo Detalles](https://github.com/Esteban1532/opalo-universo-detalles) · [sitio](https://opalo-universo-detalles.vercel.app) | Tienda en línea con carrito, pagos, inventario y panel de administración | Next.js, React, TypeScript, PostgreSQL |
 | [Cuenca Viva](https://github.com/Esteban1532/cuenca-viva) · [sitio](https://cuenca-viva-tau.vercel.app) | Plataforma para reportar y seguir casos de contaminación del agua | Next.js, Supabase, Leaflet |
+| [ICA Bienestar Animal](https://github.com/Esteban1532/ica-bienestar-conejos) | Evaluación del bienestar animal en granjas con recomendaciones de IA (Gemini) | Angular, NestJS, PostgreSQL |
 | [SGCO](https://github.com/Esteban1532/sgco) | Gestión de un consultorio odontológico con agenda, historia clínica y pagos | Python, Django, PostgreSQL |
 
 **Tecnologías:** TypeScript · JavaScript · Python · Angular · React · Next.js · FastAPI · Django · NestJS · SQL Server · PostgreSQL · Supabase · SharePoint SPFx · Git · Vercel · Google Cloud
